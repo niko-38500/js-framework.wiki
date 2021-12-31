@@ -1,1 +1,5 @@
-Welcome to the js-framework wiki!
+# Documentation
+
+- [getting started]()
+- [components]()
+- [template]()
