@@ -3,7 +3,7 @@
 - [start the project](#start-the-project)
 - [components](#components)
 - [routing](#routing)
-- [template](https://github.com/niko-38500/js-framework/wiki/Template)
+- [template](#template)
 
 ## start the project
 
