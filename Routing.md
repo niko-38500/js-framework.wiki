@@ -1,6 +1,8 @@
 # Init Routing
 
-To init the routing go to index.ts at the root of "src" and instantiate the Router class with a list of Route, like this:
+First of all you need to place the `<router></router>` tag in your html to place where the view is rendered
+
+And to init the routing go to index.ts at the root of "src" and instantiate the Router class with a list of Route, like this:
 
 ```ts
 import HomeComponent from "./app/components/home/home.component.js";
@@ -29,5 +31,5 @@ When the Router class is instantiated a first time with all the routes you want 
 Router.getInstance();
 ```
 
-the only usable method of Router is navigate(routeName or URL) that allow you to switch between components
+the only usable method of Router is navigate(routeName or URL) that allow you to switch between components.
 
