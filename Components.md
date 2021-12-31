@@ -2,6 +2,7 @@
 
 - [Create a component](#create-a-component)
 - [Lifecycle](#lifecycle)
+- [Structure](#structure)
 
 
 
