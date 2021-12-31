@@ -61,7 +61,7 @@ export default class MyComponent extends ViewModel {
 }
 ```
 
-isn't all this syntax boring to attache and destroy the event listener ? With the [template engine]() it would be more efficient and simple :wink:  
+isn't all this syntax boring to attache and destroy the event listener ? With the [template engine](https://github.com/niko-38500/js-framework/wiki/Template) it would be more efficient and simple :wink:  
 
 ## Structure
 
