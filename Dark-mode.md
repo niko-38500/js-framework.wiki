@@ -6,3 +6,15 @@
   * to get the color after use : ``` var(--colorThemeName) ```
 
 * The theme used is saved in local storage, so even if you refresh the page, you remain in the mode you chose
+
+You can handle the dark mode like that : 
+```ts
+toggleDarkMode() {
+  const isDark = document.documentElement.getAttribute("dark");
+  if (isDark === "") {
+    document.documentElement.removeAttribute("dark");
+    return;
+  }
+  document.documentElement.setAttribute("dark", "");
+}
+```
