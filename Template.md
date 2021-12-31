@@ -5,6 +5,7 @@
 - [If handler](#if-handler)
 - [For handler](#for-handler)
 - [Event binding](#event-binding)
+- [Navigation binding](#navigation-binding)
 
 
 # Two way data binding 
@@ -121,6 +122,14 @@ export default class MyComponent extends ViewModel {
 ```
 
 the event will be automatically removed on destroy when you navigate
+
+## Navigation binding
+
+you can define the navigation link in html with the name of the route on which you want to navigate
+
+```html
+<a navigate="route_name">
+```
 
 
 
