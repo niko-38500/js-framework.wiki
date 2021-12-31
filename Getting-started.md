@@ -23,6 +23,8 @@ if you are linux user you can tape this command from main path in your console
 git clone git@github.com:niko-38500/js-framework.git Documents/js-framework/ && cd $_ && npm i
 ```
 
+and then run `npm run dev` to launch the hot-reload server
+
 ## Components
 
 this framework is based on an MVVM architecture therefore the views are managed by components classes this means that all the data is managed by view owner the "viewModel", if a data change in this model the view is automatically refreshed with the fresh data.
