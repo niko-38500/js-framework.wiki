@@ -1,3 +1,3 @@
 - [getting started]()
 - [components](https://github.com/niko-38500/js-framework/wiki/components)
-- [template]()
+- [template](https://github.com/niko-38500/js-framework/wiki/Template)
