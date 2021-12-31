@@ -26,9 +26,42 @@ Well done you have created your first component
 
 ## Lifecycle
 
-// todo
+* onInit
+  * This method is started before loading the view, it is used to load data from an API for example
+* onLoaded
+  * This method is run after the view is loaded, it's useful to update or get something from the view
+* onDestroy
+  * This method is launched when a component is destroy when you navigate between the pages
+
+All the events bound to the components by the view are automatically destroyed when you destroy a component even if you don't use the onDestroy event
 
 these methods are empty in the parent so you don't have to call super
+
+```ts
+export default class MyComponent extends ViewModel {
+  myString: string = '';
+  element!: HTMLElement;
+  onInit() {
+    this.myString = 'value'
+  }
+
+  private myEvent(event: Event) {
+    event.currentTarget.classList.toggle('custom-class', 'value' === this.myString);
+  } 
+
+  onLoaded() {
+    this.element = document.querySelector('#elementId') as HTMLElement;
+    this.element.addEventListener('click', this.myEvent);
+  }
+
+  onDestroy() {
+    this.element.removeEventListener('click', this.myEvent);
+  }
+
+}
+```
+
+isn't all this syntax boring to attache and destroy the event listener ? With the [template engine]() it would be more efficient and simple :wink:  
 
 ## Structure
 
