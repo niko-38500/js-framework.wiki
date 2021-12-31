@@ -29,3 +29,23 @@ Well done you have created your first component
 // todo
 
 these methods are empty in the parent so you don't have to call super
+
+## Structure
+
+the file structure for the components is the following : 
+
+```
+src
+ |
+ ├── app
+ |   ├── components
+ |   |   └── website 
+ |   |       ├── website.component.ts 
+ |   |       └── website.html
+ |   ├── app.component.ts
+ |   └── app.html
+ |
+ └── core
+```
+
+AppComponent is the main component, it is loaded independently of the router so he must be present at the root of src/app/ 
