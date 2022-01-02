@@ -98,8 +98,7 @@ export default class MyComponent extends ViewModel {
 the syntax is a little different from the others it's not 'bind' but 'lb-for' as attribute
 
 This handler repeat the elements inside the element with the lb-for attr
-
-if you add something something to you array the new entries will be automatically displayed in the view
+if you add something to your array, the new entries will be automatically displayed in the view, to add something you have to go through the [typescript setter](https://www.typescriptlang.org/docs/handbook/2/classes.html#getters--setters) (it's generated automatically)
 
 An alternate way exist you can do : 
 
