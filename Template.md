@@ -77,7 +77,7 @@ but with this syntax the instruction is not dynamic so it is no longer affected 
 
 ## For handler
 
-The for handler allow you to loop through an array in you component : 
+The for handler allow you to loop through an array in your component : 
 
 ```ts
 export default class MyComponent extends ViewModel {
@@ -95,7 +95,11 @@ export default class MyComponent extends ViewModel {
   <p bind="item.attrB"></p>
 </div>
 ```
-the syntax is a little different from the others it's not bind but 'lb-for' as attribute
+the syntax is a little different from the others it's not 'bind' but 'lb-for' as attribute
+
+This handler repeat the elements inside the element with the lb-for attr
+
+if you add something something to you array the new entries will be automatically displayed in the view
 
 An alternate way exist you can do : 
 
